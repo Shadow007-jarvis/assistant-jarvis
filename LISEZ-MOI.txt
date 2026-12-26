@@ -1,0 +1,21 @@
+JARVIS PWA — prototype gratuit
+
+CONTENU
+- index.html : interface JARVIS et commandes simples
+- manifest.json : configuration installable
+- sw.js : cache hors-ligne de base
+
+IMPORTANT
+Une PWA doit être publiée sur une adresse HTTPS pour être installée sur l'écran d'accueil de l'iPhone.
+Ouvrir index.html comme un simple fichier ne suffit pas pour l'installation PWA.
+La reconnaissance vocale varie selon iOS/Safari et peut nécessiter une connexion.
+Ce prototype ne contient pas encore de connexion à un modèle IA externe.
+Les liens Vinted/Spotify/TikTok ouvrent leurs sites web ; le contrôle interne de ces applications n'est pas garanti.
+
+INSTALLATION SUR IPHONE (après publication HTTPS)
+1. Ouvre l'adresse du site dans Safari.
+2. Appuie sur Partager.
+3. Choisis « Sur l'écran d'accueil ».
+4. Active « Ouvrir comme app » si l'option apparaît, puis Ajouter.
+
+Pour la suite, il faudra publier gratuitement ces fichiers sur un hébergeur statique HTTPS (par exemple GitHub Pages).
